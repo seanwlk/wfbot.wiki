@@ -8,7 +8,7 @@ I update/patch/modify the code pretty often so on in some occasions it may not w
 * [player](https://github.com/seanwlk/wfbot/wiki/Player)
 * [pve](https://github.com/seanwlk/wfbot/wiki/Pve)
 * [clan](https://github.com/seanwlk/wfbot/wiki/Clan)
-* top100 [deprecated]
+* [top100 (deprecated)](https://github.com/seanwlk/wfbot/wiki/Top100)
 * [top10](https://github.com/seanwlk/wfbot/wiki/Top10)
 * [news](https://github.com/seanwlk/wfbot/wiki/News)
 * [push_news](https://github.com/seanwlk/wfbot/wiki/Push_news)
