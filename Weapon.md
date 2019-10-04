@@ -7,7 +7,7 @@ Once the search has found a list of weapons with your keyword, it will wait 20 s
 * Awaited reply after the keyword search returned a list of guns
 
 Example:
-> !resources 32131,43522,5543,565,170
+> !weapon alpha
 
 ## Dependencies
 * Discord APIs
