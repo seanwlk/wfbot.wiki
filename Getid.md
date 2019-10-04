@@ -6,5 +6,5 @@ Searches for users currently online in Warface EU server and returns the rank an
 
 ## Dependencies
 * Discord APIs
-* Warface EU server
+* Warface EU game server
 * [warfacebot](https://github.com/Levak/warfacebot)
